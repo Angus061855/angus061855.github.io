@@ -1,5 +1,5 @@
 window.AS_SITE_CONFIG = Object.freeze({
-  officialInstagram: 'https://www.instagram.com/as061855/',
+  officialInstagram: 'https://www.instagram.com/asent_061855_/',
   // 原有估算公式的起始值；不是逐筆登記的實際面試人數。
   interviewCount: 3000,
   getInterviewCount: function (now) {
